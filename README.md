@@ -182,7 +182,7 @@ Staged pipeline (ingest → transform → train → evaluate) over the 53,940-ro
 
 - Portfolio: **[shyam-portfolio.pages.dev](https://shyam-portfolio.pages.dev)**
 - GitHub: [github.com/SHYAMFRANCIS](https://github.com/SHYAMFRANCIS)
-- LinkedIn: [linkedin.com/in/shyam-francis](https://www.linkedin.com/in/shyam-francis)
+- LinkedIn: [linkedin.com/in/shyam-francis-75163132b](https://www.linkedin.com/in/shyam-francis-75163132b/)
 - Email: [francisshyam26@gmail.com](mailto:francisshyam26@gmail.com)
 - Open an issue on any repo to reach me — I read every one.
 
