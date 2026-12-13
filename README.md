@@ -4,6 +4,9 @@
 
 > Machine learning and full-stack developer building ML systems, RAG agents, secure backends, and web applications. **39 public repositories and counting.**
 
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-shyam--portfolio.pages.dev-1a56db?style=for-the-badge&logo=cloudflare&logoColor=white)](https://shyam-portfolio.pages.dev)
+[![Portfolio Repo](https://img.shields.io/badge/Source-portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SHYAMFRANCIS/portfolio)
+
 ---
 
 ## About Me
@@ -177,7 +180,10 @@ Staged pipeline (ingest → transform → train → evaluate) over the 53,940-ro
 
 ## Contact
 
+- Portfolio: **[shyam-portfolio.pages.dev](https://shyam-portfolio.pages.dev)**
 - GitHub: [github.com/SHYAMFRANCIS](https://github.com/SHYAMFRANCIS)
+- LinkedIn: [linkedin.com/in/shyam-francis](https://www.linkedin.com/in/shyam-francis)
+- Email: [francisshyam26@gmail.com](mailto:francisshyam26@gmail.com)
 - Open an issue on any repo to reach me — I read every one.
 
 ---
