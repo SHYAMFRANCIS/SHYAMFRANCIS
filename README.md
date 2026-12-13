@@ -2,10 +2,9 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Machine+Learning+Engineer;Full-Stack+Developer;RAG+and+LLM+Applications;Spring+Boot+%2B+React+%2B+Python;Open+Source+Builder)](https://github.com/SHYAMFRANCIS)
 
-> Machine learning and full-stack developer building ML systems, RAG agents, secure backends, and web applications. **40 public repositories and counting.**
+> Machine learning and full-stack developer building ML systems, RAG agents, secure backends, and web applications. **39 public repositories and counting.**
 
 [![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-shyam--portfolio.pages.dev-1a56db?style=for-the-badge&logo=cloudflare&logoColor=white)](https://shyam-portfolio.pages.dev)
-[![Portfolio Repo](https://img.shields.io/badge/Source-portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SHYAMFRANCIS/portfolio)
 
 ---
 
@@ -16,7 +15,7 @@ I'm a developer working at the intersection of **machine learning**, **secure ba
 - Currently building: ML pipelines, RAG agents, and Spring Boot + React applications
 - Focus areas: NLP, document understanding, time-series forecasting, LLM agents, application security
 - Core stack: **Python** (ML, Streamlit, LangChain) + **Java/Spring Boot** (security, JPA) + **TypeScript/React** (Next.js, Vite, MUI, Tailwind) + **SQL**
-- 40 public repositories spanning ML, NLP, RAG, security engineering, and web projects
+- 39 public repositories spanning ML, NLP, RAG, security engineering, and web projects
 - Philosophy: ship working systems, document them well, iterate fast
 
 I work on the full lifecycle — data prep and modeling, hardened backend APIs, and usable frontends — with an emphasis on reproducible, production-minded projects.
